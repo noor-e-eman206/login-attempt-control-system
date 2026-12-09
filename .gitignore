@@ -1,0 +1,22 @@
+# Database & logs
+*.db
+*.log
+userdata.db
+login_attempts.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
